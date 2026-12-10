@@ -1,0 +1,7 @@
+{
+  "name": "kinmap-db-tests",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node rls.test.mjs ../schema.sql" },
+  "dependencies": { "embedded-postgres": "19.0.0-beta.20", "pg": "^8.23.1" }
+}
